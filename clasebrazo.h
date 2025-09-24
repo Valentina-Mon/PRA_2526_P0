@@ -7,7 +7,7 @@ class BrazoRobotico {
 		int x;   // Atributos (int x,y,z;) 
 		int  y;
 		int z;
-		bool sujeto; // True or false si lo esta sujetando 
+		bool sujeto= false; // True or false si lo esta sujetando 
 	
 	public: 
 		// Metodo constructor 

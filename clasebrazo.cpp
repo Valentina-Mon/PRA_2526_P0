@@ -29,14 +29,14 @@ bool  BrazoRobotico::getsujeto() {
 
 
 void BrazoRobotico::coger() { // si no esta sujetando la cosa , ahora si 
-	if (sujeto ==0) {
-		sujeto = 1;
+	if (sujeto ==false) {
+		sujeto = true;
 	}
 }
 
 void BrazoRobotico::soltar() { // si lo estoy sujetando, ahora la suelto  
-	if (sujeto ==1) {
-		sujeto = 0;
+	if (sujeto ==true) {
+		sujeto = false;
 	}
 }
 
